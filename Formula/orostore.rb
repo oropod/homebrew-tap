@@ -2,9 +2,9 @@
 class Orostore < Formula
   desc "Manage your organisation's Oropod Storage: crew, Seats and managers"
   homepage "https://oropod.com"
-  url "https://github.com/oropod/homebrew-tap/releases/download/orostore-v0.8.1/orostore-0.8.1-macos.tar.gz"
-  sha256 "fb3cba446f3db83b595fb6dcf5ccc89df6cf47b816e2b19771c9f450a7362762"
-  version "0.8.1"
+  url "https://github.com/oropod/homebrew-tap/releases/download/orostore-v0.9.0/orostore-0.9.0-macos.tar.gz"
+  sha256 "a0218043c2e2c185c7ae568b20a1f178ca95f743b62b814330a00ec97db5f9fa"
+  version "0.9.0"
 
   depends_on macos: :sequoia
 

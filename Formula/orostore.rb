@@ -2,14 +2,15 @@
 class Orostore < Formula
   desc "Manage your organisation's Oropod Storage: crew, Seats and managers"
   homepage "https://oropod.com"
-  url "https://github.com/oropod/homebrew-tap/releases/download/orostore-v0.9.0/orostore-0.9.0-macos.tar.gz"
-  sha256 "a0218043c2e2c185c7ae568b20a1f178ca95f743b62b814330a00ec97db5f9fa"
-  version "0.9.0"
+  url "https://github.com/oropod/homebrew-tap/releases/download/orostore-v0.10.0/orostore-0.10.0-macos.tar.gz"
+  sha256 "1bf45d5a8cca4948458174c7a05dc9927aad7a0e3c8e70ca133220634ddeb0a3"
+  version "0.10.0"
 
   depends_on macos: :sequoia
 
   def install
     bin.install "orostore"
+    doc.install "THIRD-PARTY-NOTICES.txt"
   end
 
   test do

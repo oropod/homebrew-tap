@@ -2,9 +2,9 @@
 class Orostore < Formula
   desc "Manage your organisation's Oropod Storage, and mirror folders to it"
   homepage "https://oropod.com"
-  url "https://github.com/oropod/homebrew-tap/releases/download/orostore-v0.10.1/orostore-0.10.1-macos.tar.gz"
-  sha256 "632ffc6b7d87908e8c348c97c9810b4b96f0ba6506195a2468bd238cc5839fd6"
-  version "0.10.1"
+  url "https://github.com/oropod/homebrew-tap/releases/download/orostore-v0.11.0/orostore-0.11.0-macos.tar.gz"
+  sha256 "eead0ac122a95a79f6b9c94f9e1675f09bb54f095a41ee0772321048f54ef919"
+  version "0.11.0"
 
   depends_on macos: :sequoia
 
